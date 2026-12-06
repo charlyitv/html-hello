@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chamber of Secrets - Tienda de Coleccionables</title>
+    <meta name="description"
+        content="Chamber of Secrets - Tienda especializada en cartas coleccionables de Pokémon y One Piece">
+    <meta name="keywords" content="Pokémon, One Piece, cartas coleccionables, tienda">
+    <meta name="author" content="Chamber of Secrets">
+
+    <!-- Schema.org markup para motores de búsqueda -->
+    <meta itemprop="name" content="Chamber of Secrets">
+    <meta itemprop="description" content="Tienda de cartas coleccionables de Pokémon y One Piece">
+    <meta itemprop="image"
+        content="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKvifFnFX9ioazzw89klLKr7-829c8Ne873BiURxZORQ&s=10">
+
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- Datos estructurados JSON-LD para Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Chamber of Secrets",
+        "description": "Tienda de cartas coleccionables de Pokémon y One Piece",
+        "url": "https://chamberofsecrets.com",
+        "telephone": "+1234567890",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Ciudad",
+            "addressCountry": "País"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "10:00",
+                "closes": "20:00"
+            }
+        ],
+        "sameAs": [
+            "https://instagram.com/chamberofsecrets",
+            "https://facebook.com/chamberofsecrets"
+        ]
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- Enlace de salto para navegación por teclado (accesibilidad) -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <header role="banner">
+        <nav role="navigation" aria-label="Menú principal de navegación">
+            <ul>
+                <li><a href="#inicio" aria-current="page">Inicio</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+
+        <!-- Sección Inicio -->
+        <section class="hero" id="inicio" aria-labelledby="inicio-titulo" itemscope
+            itemtype="https://schema.org/Product">
+            <h1 id="inicio-titulo" itemprop="name">🔮 Chamber of Secrets</h1>
+            <p itemprop="description">Tu tienda de cartas coleccionables de Pokémon y One Piece</p>
+            <div class="logos" role="img" aria-label="Logos de Pokémon y One Piece">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKvifFnFX9ioazzw89klLKr7-829c8Ne873BiURxZORQ&s=10"
+                    alt="Logo oficial de Pokémon">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD0MWJ9NvXjOH0Wela_Zsum7Usc2yfdRo57e49pUBHlA&s=10"
+                    alt="Logo oficial de One Piece">
+            </div>
+        </section>
+
+        <!-- Sección Galería -->
+        <section class="hero" id="galeria" aria-labelledby="galeria-titulo" itemscope
+            itemtype="https://schema.org/Collection">
+            <h2 id="galeria-titulo">Galería</h2>
+            <p>Descubre nuestros productos destacados</p>
+            <div class="cards" role="list" aria-label="Lista de categorías de productos">
+                <div class="card" role="listitem" itemscope itemtype="https://schema.org/Product">
+                    <h3 itemprop="name">Pokémon</h3>
+                    <p itemprop="description">Cartas, figuras y accesorios</p>
+                </div>
+                <div class="card" role="listitem" itemscope itemtype="https://schema.org/Product">
+                    <h3 itemprop="name">One Piece</h3>
+                    <p itemprop="description">Cartas y coleccionables</p>
+                </div>
+                <div class="card" role="listitem" itemscope itemtype="https://schema.org/Product">
+                    <h3 itemprop="name">Novedades</h3>
+                    <p itemprop="description">Los últimos lanzamientos</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section class="hero" id="contacto" aria-labelledby="contacto-titulo" itemscope
+            itemtype="https://schema.org/ContactPoint">
+            <h2 id="contacto-titulo">Contacto</h2>
+            <p>¡Síguenos en redes sociales y entérate de todas las novedades!</p>
+            <div class="social-links" role="group" aria-label="Enlaces a redes sociales">
+                <a href="#" class="social-btn" aria-label="Síguenos en Instagram">Instagram</a>
+                <a href="#" class="social-btn" aria-label="Síguenos en Facebook">Facebook</a>
+                <a href="#" class="social-btn" aria-label="Contáctanos por WhatsApp">WhatsApp</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Chamber of Secrets - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+
+</html>
